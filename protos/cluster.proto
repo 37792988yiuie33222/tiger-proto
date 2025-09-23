@@ -1,7 +1,7 @@
 syntax = "proto3";
 
 package protob;
-option go_package = "../afternewtige/app/protob/";
+option go_package = "../../tiger-server/app/protob/";
 
 message Notices{
   oneof message{
@@ -19,5 +19,13 @@ message RpcOfflineReq{
 }
 
 message RpcRes{
+  int32 code = 1;
+}
+
+message JoinGameReq{
+  string playerId = 1;  //玩家ID
+}
+
+message JoinGameRes{
   int32 code = 1;
 }

@@ -1,6 +1,6 @@
 syntax = "proto3";
 package protob;
-option go_package = "../afternewtige/app/protob/";
+option go_package = "../../tiger-server/app/protob/";
 
 import "common.proto";
 
@@ -41,10 +41,13 @@ message TaskInfo{
 }
 
 // 下注返回
-message SpinRes{
+message SpinRes{00
+  0
   int32 code = 1;
+  RewardResult result = 2;
 }
 
 message RewardResult{
-  repeated int32 results = 1;  //开奖列表  N行结果汇合到一行
+  repeated int32 results = 1;  //开奖列表 N行结果汇合到一行
+  int64 win = 2;               //派彩
 }
