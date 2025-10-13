@@ -1,6 +1,6 @@
 syntax = "proto3";
 package protob;
-option go_package = "../afternewtige/app/protob/";
+option go_package = "../../tiger-server/app/protob/";
 
 message BaseCommon{
   int32 code = 1;

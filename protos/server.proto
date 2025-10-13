@@ -41,8 +41,7 @@ message TaskInfo{
 }
 
 // 下注返回
-message SpinRes{00
-  0
+message SpinRes{
   int32 code = 1;
   RewardResult result = 2;
 }
